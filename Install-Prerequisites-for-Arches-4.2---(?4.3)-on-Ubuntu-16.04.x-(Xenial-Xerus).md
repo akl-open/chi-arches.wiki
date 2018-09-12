@@ -112,7 +112,7 @@ sudo apt-get install postgresql-9.6-postgis-2.3 -y
 
  
 
-sudo -u postgres psql -d postgres -c "ALTER USER postgres with encrypted password 'postgis';" 
+sudo -u postgres psql -d postgres -c "ALTER USER postgres with encrypted password '<insert password here>';" 
 
  
 
@@ -219,6 +219,7 @@ sudo apt-get install couchdb
  
 
 * just hit enter and select all the defaults for couch db: standalone, no admin password 
+* revise this for production use
 
  
 
