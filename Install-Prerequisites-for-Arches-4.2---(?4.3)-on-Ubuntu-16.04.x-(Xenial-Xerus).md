@@ -112,7 +112,7 @@ sudo apt-get install postgresql-9.6-postgis-2.3 -y
 
  
 
-sudo -u postgres psql -d postgres -c "ALTER USER postgres with encrypted password '<insert password here>';" 
+sudo -u postgres psql -d postgres -c "ALTER USER postgres with encrypted password '`<insert password here>`';" 
 
  
 
