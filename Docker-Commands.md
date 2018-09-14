@@ -1,5 +1,12 @@
 # Basics
 
+## Checking version
+`$ docker -v`
+
+- should output something like (depending on the build of docker you installed)
+
+`Docker version 18.06.1-ce, build e68fc7a`
+
 ## Command Structure
 
 > `the tool` `the context` `the command` `the container image` `the process to run inside container`
