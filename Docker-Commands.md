@@ -14,3 +14,5 @@
 - Example
 
 > `$ docker` `container` `run` `alpine` `echo "Hello World"`
+
+- The process to run inside the container can be any valid Linux commands
