@@ -1,4 +1,4 @@
-#Welcome to the chi-arches wiki!
+# Welcome to the chi-arches wiki!
 
 ## Contents
 
