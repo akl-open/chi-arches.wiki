@@ -1,4 +1,4 @@
-# install ubuntu 16.04 dev software for Arches
+# Installing General Dev Software on Ubuntu 16.04
 
 ## Update all package repos
 `$ sudo apt update`
@@ -223,6 +223,4 @@ https://github.com/creationix/nvm#install-script
 
 - Note: pylint needs to be installed using pip per python virtual environment for python debugging
 
-## Install PostgreSQL
-
-- TODO
+_**Follow the next How-to for installing Arches specific re-reqs.**_
