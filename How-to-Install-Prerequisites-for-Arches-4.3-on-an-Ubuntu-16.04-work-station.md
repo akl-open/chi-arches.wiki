@@ -1,3 +1,5 @@
+**Note:** Before following this how-to, please follow the how-to for [setting up a local Ubuntu 16.04 work-station](https://github.com/akl-open/chi-arches/wiki/How-to-Create-an-Ubuntu-16.04-work-station)
+
 ## [1] starting from a fresh install of 16.04 into a Virtual Box install all the prerequisites 
 
  
