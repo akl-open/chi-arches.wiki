@@ -2,232 +2,125 @@
 
 ## Check Ubuntu repo's are up to date 
 
-`$ sudo  apt-get update`
+`$ sudo apt update`
 
-`$ sudo apt-get upgrade`
+`$ sudo apt upgrade`
 
 `$ sudo apt autoremove`
 
+## Install Ubuntu packages that Arches depends on
 
-## Install Ubuntu packages for Arches 
+`$ sudo apt-get install -y make python-software-properties`
 
-sudo apt-get install -y libxml2-dev 
+`$ sudo add-apt-repository -y ppa:ubuntugis/ubuntugis-unstable`
 
- 
+`$ sudo apt update`
 
-sudo apt-get install -y libproj-dev 
+`$ sudo apt install -y libxml2-dev`
 
- 
+`$ sudo apt install -y libproj-dev`
 
-sudo apt-get install -y libjson0-dev 
+`$ sudo apt install -y libjson0-dev`
 
- 
+`$ sudo apt install -y xsltproc`
 
-sudo apt-get install -y xsltproc 
+`$ sudo apt install -y docbook-xsl`
 
- 
+`$ sudo apt install -y docbook-mathml`
 
-sudo apt-get install -y docbook-xsl 
+`$ sudo apt install -y libgdal1-dev`
 
- 
+`$ sudo apt install -y libpq-dev`
 
-sudo apt-get install -y docbook-mathml 
-
- 
-
-sudo apt-get install -y libgdal1-dev 
-
- 
-
-sudo apt-get install -y libpq-dev 
-
- 
-
- 
-
-*  needed for some additional qgis or similar functionality 
-
- 
-
-sudo apt-get install -y make python-software-properties 
-
- 
-
-sudo add-apt-repository -y ppa:ubuntugis/ubuntugis-unstable 
+- needed for some additional qgis or similar functionality 
 
 ### install the yarn package manager
 
-
-sudo npm install -g yarn 
+`$ sudo npm install -g yarn`
  
-
 ### install Java 
 
- 
-
-sudo apt-get install openjdk-8-jre-headless -y 
-
- 
+`$ sudo apt-get install openjdk-8-jre-headless -y`
 
 ## install postgres and postgis 
 
- 
+`$ sudo add-apt-repository "deb http://apt.postgresql.org/pub/repos/apt/ xenial-pgdg main"`
 
-sudo add-apt-repository "deb http://apt.postgresql.org/pub/repos/apt/ xenial-pgdg main" 
+`$ wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -`
 
- 
+`$ sudo apt-get update`
 
-wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add - 
+`$ sudo apt-get install postgresql-9.6 postgresql-contrib-9.6 -y`
 
- 
+`$ sudo apt-get install postgresql-9.6-postgis-2.3 -y`
 
-sudo apt-get update 
+`$ sudo -u postgres psql -d postgres -c "ALTER USER postgres with encrypted password '<insert password here>';"`
 
- 
+`$ sudo echo "*:*:*:postgres:<insert password here>" >> ~/.pgpass`
 
-sudo apt-get install postgresql-9.6 postgresql-contrib-9.6 -y 
+`$ sudo chmod 600 ~/.pgpass`
 
- 
+`$ sudo chmod 666 /etc/postgresql/9.6/main/postgresql.conf`
 
-sudo apt-get install postgresql-9.6-postgis-2.3 -y 
+`$ sudo chmod 666 /etc/postgresql/9.6/main/pg_hba.conf`
 
- 
+`$ sudo echo "standard_conforming_strings = off" >> /etc/postgresql/9.6/main/postgresql.conf`
 
-sudo -u postgres psql -d postgres -c "ALTER USER postgres with encrypted password '`<insert password here>`';" 
+`$ sudo echo "listen_addresses = '*'" >> /etc/postgresql/9.6/main/postgresql.conf`
 
- 
+`$ sudo echo "#TYPE   DATABASE  USER  CIDR-ADDRESS  METHOD" > /etc/postgresql/9.6/main/pg_hba.conf` 
 
-sudo echo "*:*:*:postgres:postgis" >> ~/.pgpass 
+`$ sudo echo "local   all       all                 trust" >> /etc/postgresql/9.6/main/pg_hba.conf`
 
- 
+`$ sudo echo "host    all       all   127.0.0.1/32  trust" >> /etc/postgresql/9.6/main/pg_hba.conf`
 
-sudo chmod 600 ~/.pgpass 
+`$ sudo echo "host    all       all   ::1/128       trust" >> /etc/postgresql/9.6/main/pg_hba.conf`
 
- 
+`$ sudo echo "host    all       all   0.0.0.0/0     md5" >> /etc/postgresql/9.6/main/pg_hba.conf`
 
-sudo chmod 666 /etc/postgresql/9.6/main/postgresql.conf 
-
- 
-
-sudo chmod 666 /etc/postgresql/9.6/main/pg_hba.conf 
-
- 
-
-sudo echo "standard_conforming_strings = off" >> /etc/postgresql/9.6/main/postgresql.conf 
-
- 
-
-sudo echo "listen_addresses = '*'" >> /etc/postgresql/9.6/main/postgresql.conf 
-
- 
-
-sudo echo "#TYPE   DATABASE  USER  CIDR-ADDRESS  METHOD" > /etc/postgresql/9.6/main/pg_hba.conf 
-
- 
-
-sudo echo "local   all       all                 trust" >> /etc/postgresql/9.6/main/pg_hba.conf 
-
- 
-
-sudo echo "host    all       all   127.0.0.1/32  trust" >> /etc/postgresql/9.6/main/pg_hba.conf 
-
- 
-
-sudo echo "host    all       all   ::1/128       trust" >> /etc/postgresql/9.6/main/pg_hba.conf 
-
- 
-
-sudo echo "host    all       all   0.0.0.0/0     md5" >> /etc/postgresql/9.6/main/pg_hba.conf 
-
- 
-
-sudo service postgresql restart 
-
- 
-
- 
+`$ sudo service postgresql restart`
 
 ### set up postgis 
 
- 
+`$ sudo -u postgres psql -d postgres -c "CREATE EXTENSION postgis;"`
 
-sudo -u postgres psql -d postgres -c "CREATE EXTENSION postgis;" 
+`$ sudo -u postgres createdb -E UTF8 -T template0 --locale=en_US.utf8 template_postgis_20`
 
- 
+`$ sudo -u postgres psql -d postgres -c "UPDATE pg_database SET datistemplate='true' WHERE datname='template_postgis_20'"`
 
-sudo -u postgres createdb -E UTF8 -T template0 --locale=en_US.utf8 template_postgis_20 
+`$ sudo -u postgres psql -d template_postgis_20 -c "CREATE EXTENSION postgis;"`
 
- 
+`$ sudo -u postgres psql -d template_postgis_20 -c "GRANT ALL ON geometry_columns TO PUBLIC;"`
 
-sudo -u postgres psql -d postgres -c "UPDATE pg_database SET datistemplate='true' WHERE datname='template_postgis_20'" 
+`$ sudo -u postgres psql -d template_postgis_20 -c "GRANT ALL ON geography_columns TO PUBLIC;"`
 
- 
+`$ sudo -u postgres psql -d template_postgis_20 -c "GRANT ALL ON spatial_ref_sys TO PUBLIC;"`
 
-sudo -u postgres psql -d template_postgis_20 -c "CREATE EXTENSION postgis;" 
+`$ sudo -u postgres createdb training -T template_postgis_20`
 
- 
-
-sudo -u postgres psql -d template_postgis_20 -c "GRANT ALL ON geometry_columns TO PUBLIC;" 
-
- 
-
-sudo -u postgres psql -d template_postgis_20 -c "GRANT ALL ON geography_columns TO PUBLIC;" 
-
- 
-
-sudo -u postgres psql -d template_postgis_20 -c "GRANT ALL ON spatial_ref_sys TO PUBLIC;" 
-
- 
-
-sudo -u postgres createdb training -T template_postgis_20 
-
- 
-
-## install couchdb 
-
- 
-
-sudo add-apt-repository "deb https://apache.bintray.com/couchdb-deb xenial main" 
-
- 
-
-sudo apt-get update 
-
- 
-
-sudo apt-get install couchdb 
-
- 
-
-* just hit enter and select all the defaults for couch db: standalone, no admin password 
-* revise this for production use
-
- 
-
-
-
-
- 
 
 ### To test your postgres database connection using psql, run the following command: 
 
- 
+`$ psql -U postgres -W`
 
-psql -U postgres -W 
+- enter your password of '<insert password here>' which we configured above when prompted. You should be able to access the psql console. 
 
- 
-
-* and enter your password of 'postgis' which we configured above when prompted. You should be able to access the psql console. 
-
-* type \q to quit 
-
- 
+- type \q to quit 
 
 ### Install pgAdmin (optional) 
 
-sudo apt-get install pgadmin3 
+`$ sudo apt install pgadmin3`
 
- 
+## install couchdb 
+
+`$ sudo add-apt-repository "deb https://apache.bintray.com/couchdb-deb xenial main"`
+
+`$ sudo apt update`
+
+`$ sudo apt install couchdb`
+
+- just hit enter and select all the defaults for couch db: standalone, no admin password 
+- revise this for production use
 
 * if you don't upgrade nodejs then when you use yarn to try and install an arches project later you will get version error messages 
 
@@ -253,8 +146,6 @@ error Found incompatible module
 
 info Visit https://yarnpkg.com/en/docs/cli/install for documentation about this command. 
 
- 
+## Finally remove old packages (optional)
 
-## optional remove old packages 
-
-sudo apt autoremove 
+`$ sudo apt autoremove`
