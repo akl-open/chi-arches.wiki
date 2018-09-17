@@ -1,30 +1,15 @@
 **Note:** Before following this how-to, please follow the how-to for [setting up a local Ubuntu 16.04 work-station](https://github.com/akl-open/chi-arches/wiki/How-to-Create-an-Ubuntu-16.04-work-station)
 
-## [1] starting from a fresh install of 16.04 into a Virtual Box install all the prerequisites 
+## Check Ubuntu repo's are up to date 
 
- 
+`$ sudo  apt-get update`
 
-sudo  apt-get update 
+`$ sudo apt-get upgrade`
 
-sudo apt-get upgrade 
+`$ sudo apt autoremove`
 
- 
 
-sudo apt autoremove 
-
- 
-
-* python 2.7.12 is installed on Ubuntu 16.04 so no need to install python 
-
- 
-
-sudo apt install build-essential 
-
- 
-
-## then install Vritual Box guest additions if running in Virtual Box. Either way, build-essential package is required by Arches. 
-
- 
+## Install Ubuntu packages for Arches 
 
 sudo apt-get install -y libxml2-dev 
 
@@ -70,16 +55,10 @@ sudo apt-get install -y make python-software-properties
 
 sudo add-apt-repository -y ppa:ubuntugis/ubuntugis-unstable 
 
- 
+### install the yarn package manager
 
- 
 
-sudo apt-get install python-pip -y 
-
- 
-
-pip install virtualenv==13.1.2 
-
+sudo npm install -g yarn 
  
 
 ### install Java 
@@ -90,7 +69,7 @@ sudo apt-get install openjdk-8-jre-headless -y
 
  
 
-### install postgres and postgis 
+## install postgres and postgis 
 
  
 
@@ -204,7 +183,7 @@ sudo -u postgres createdb training -T template_postgis_20
 
  
 
-### install couchdb 
+## install couchdb 
 
  
 
@@ -225,33 +204,8 @@ sudo apt-get install couchdb
 
  
 
-### install node and yarn 
 
- 
 
-sudo apt-get update -y 
-
- 
-
-* this will install nodejs v 4.2 
-
-sudo apt-get install nodejs-legacy -y 
-
- 
-
-* this will install npm v 3.5 
-
-sudo apt-get install npm -y 
-
- 
-
-sudo npm install -g yarn 
-
- 
-
-### upgrade pip 
-
-python -m pip install --upgrade pip 
 
  
 
@@ -301,34 +255,6 @@ info Visit https://yarnpkg.com/en/docs/cli/install for documentation about this 
 
  
 
- 
-
-###  Install latest LTS node.js 
-
-* Step 1 – Add Node.js PPA 
-
- 
-
-sudo apt-get install curl python-software-properties 
-
-curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash - 
-
- 
-
-* Step 2 – Install Node.js on Ubuntu 
-
-sudo apt-get install nodejs 
-
- 
-
-* Step 3 – Test Node.js and NPM Version 
-
-node -v  
-
-npm -v 
-
- 
-
-### optional remove old packages 
+## optional remove old packages 
 
 sudo apt autoremove 
