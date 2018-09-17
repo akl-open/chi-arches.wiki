@@ -40,7 +40,7 @@
  
 ### install Java 
 
-`$ sudo apt-get install openjdk-8-jre-headless -y`
+`$ sudo apt install openjdk-8-jre-headless -y`
 
 ## install postgres and postgis 
 
