@@ -119,33 +119,6 @@
 
 `$ sudo apt install couchdb`
 
-- just hit enter and select all the defaults for couch db: standalone, no admin password 
-- revise this for production use
-
-* if you don't upgrade nodejs then when you use yarn to try and install an arches project later you will get version error messages 
-
-* see below 
-
- 
-
-yarn install v1.9.2 
-
-warning You are using Node "4.2.6" which is not supported and may encounter bugs or unexpected behavior. Yarn supports the following semver range: "^4.8.0 || ^5.7.0 || ^6.2.2 || >=8.0.0" 
-
-warning package.json: No license field 
-
-warning arches: No license field 
-
-[1/4] Resolving packages... 
-
-[2/4] Fetching packages... 
-
-error mapbox-gl@0.45.0: The engine "node" is incompatible with this module. Expected version ">=6.4.0". 
-
-error Found incompatible module 
-
-info Visit https://yarnpkg.com/en/docs/cli/install for documentation about this command. 
-
 ## Finally remove old packages (optional)
 
 `$ sudo apt autoremove`
