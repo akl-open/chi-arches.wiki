@@ -18,6 +18,13 @@ Before following this how-to see how-to make an Ubuntu workstation and how-to in
 
 `$ pip install arches --no-binary :all:`
 
-- Use git to clone the repo akl-open/chi-arches into Projects/chi_arches
+- TODO - set up git / arches - do not do this yet - Use git to clone the repo akl-open/chi-arches into Projects/chi_arches
 
 
+- then use arches to install elasticsearch
+
+`$ cd chi_arches`
+
+`$ python manage.py es install`
+
+***
