@@ -7,3 +7,7 @@
 `$ git config --global user.name "jsmith"`
 
 `$ git config --global user.email 1234567+jsmith@users.noreply.github.com`
+
+## Check your user settings
+
+`$ git config --list`
