@@ -18,3 +18,6 @@ Before following this how-to see how-to make an Ubuntu workstation and how-to in
 
 `$ pip install arches --no-binary :all:`
 
+- Use git to clone the repo akl-open/chi-arches into Projects/chi_arches
+
+
