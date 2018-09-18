@@ -16,3 +16,9 @@
 > `$ docker` `container` `run` `alpine` `echo "Hello World"`
 
 - The process to run inside the container can be any valid Linux commands
+
+## Container Commands
+
+- List containers
+
+`$ docker container ls -l`
