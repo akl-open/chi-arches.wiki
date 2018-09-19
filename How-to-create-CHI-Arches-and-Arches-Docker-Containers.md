@@ -18,13 +18,37 @@ Before following this how-to see how-to make an Ubuntu workstation and how-to in
 
 `$ pip install arches --no-binary :all:`
 
-- TODO - set up git / arches - do not do this yet - Use git to clone the repo akl-open/chi-arches into Projects/chi_arches
+- Create an Arches project (e.g. named chi_arches_base)
 
+`$ arches-project create chi_arches_base`
+
+- change local settings
+
+`$ cd chi_arches_base/chi_arches_base`
+
+- Open settings_local.py and uncomment (delete '#') database, elasticsearch and password settings
+- change the database password to the one used when installing postgresql
+- change number of password characters required and add any additional special characters permitted
 
 - then use arches to install elasticsearch
 
-`$ cd chi_arches`
+`$ cd ..`
 
-`$ python manage.py es install`
+`$ python manage.py es install -d ~/Projects/`
+
+- start elasticsearch running
+- open a new term to run elasticsearch
+
+`$ ~/Projects/elasticsearch-5.2.1/bin/elasticsearch`
+
+- then create a new Arches postgresql database in your other term
+
+`$ python manage.py packages -o setup_db`
+
+- run the development web server
+
+`$ python manage.py runserver`
+
+- Open Chrome and enter localhost:8000 in the address bar
 
 ***
