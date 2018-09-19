@@ -52,3 +52,6 @@ Before following this how-to see how-to make an Ubuntu workstation and how-to in
 - Open Chrome and enter localhost:8000 in the address bar
 
 ***
+# Container Setup 
+
+- TODO
