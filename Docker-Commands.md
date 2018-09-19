@@ -22,3 +22,12 @@
 - List containers
 
 `$ docker container ls -l`
+
+## System / status commands
+
+- find out all about the underlying OS, available RAM, CPU's, version of Docker, etc.
+`$ docker system info`
+
+- find out about container / image resource consumption
+`$ docker system df`
+
