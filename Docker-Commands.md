@@ -44,3 +44,8 @@
 - nothing displays until something is run. open another term and run a command like the following to see event output
 
 `$ docker container run --rm alpine echo "Hello World"`
+
+- the docker event output can be formatted to make it easier to see the container lifecycle
+
+` docker system events --format 'Type={{.Type}} Image={{.Image}} Action={{.Action}}'`
+
