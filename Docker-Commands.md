@@ -26,8 +26,13 @@
 ## System / status commands
 
 - find out all about the underlying OS, available RAM, CPU's, version of Docker, etc.
+
 `$ docker system info`
 
 - find out about container / image resource consumption
+
 `$ docker system df`
 
+- See a detailed view of container / image resource consumption
+
+`$ docker system df -v`
