@@ -47,5 +47,5 @@
 
 - the docker event output can be formatted to make it easier to see the container lifecycle
 
-` docker system events --format 'Type={{.Type}} Image={{.Image}} Action={{.Action}}'`
+`$ docker system events --format 'Type={{.Type}} Image={{.Actor.Attributes.image}} Action={{.Action}}'`
 
