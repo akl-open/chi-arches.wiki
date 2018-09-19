@@ -36,3 +36,11 @@
 - See a detailed view of container / image resource consumption
 
 `$ docker system df -v`
+
+- We can output docker system events
+
+`$ docker system events`
+
+- nothing displays until something is run. open another term and run a command like the following to see event output
+
+`$ docker container run --rm alpine echo "Hello World"`
