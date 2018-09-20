@@ -152,3 +152,21 @@ Note: docker containers can be attached to more than one docker network. This al
 - check the install
 
 `$ docker-compose --version`
+
+### Basic Docker Compose Commands
+
+- run an application (assumes a valid docker-compose.yml file exists in current directory)
+
+`$ docker-compose up`
+
+- run an application in the background (assumes a valid docker-compose.yml file exists in current directory)
+
+`$ docker-compose up -d`
+
+- list the services that the application is made up of
+
+`$ docker-compose ps`
+
+- tear down the application and clean up
+
+`$ docker-compose down`
