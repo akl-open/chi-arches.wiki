@@ -39,6 +39,21 @@
 
 `$ docker container exec -it cont-a /bin/sh`
 
+- remove all containers than are not in a running status, you can append the flag -f to force prune without prompting to ask if you are sure
+
+`$ docker container prune`
+
+- remove all containers from your system including the running ones (WARNING this can't be undone)
+
+`$ docker container rm -f $(docker container ls -aq)`
+
+
+## Image commands
+
+- prune orphaned image layers (which could have built up over time), you can append the flag -f to force prune without prompting to ask if you are sure
+
+`$ docker image prune`
+
 ## System / status commands
 
 - find out all about the underlying OS, available RAM, CPU's, version of Docker, etc.
