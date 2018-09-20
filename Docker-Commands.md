@@ -58,6 +58,11 @@
 `80/tcp -> 0.0.0.0:32768`
 
 - you can then use that port and open a browser and go to localhost:32768 and see the 'Welcome to nginx' web page.
+- to get the port number you could also use the inspect cmd
+
+`$ docker container inspect web | grep HostPort`
+
+
 
 ## Image commands
 
