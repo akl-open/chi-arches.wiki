@@ -35,7 +35,9 @@
 
 `$ docker container inspect --format "{{.NetworkSettings.IPAddress}}" cont1`
 
+- execute an interactive shell in a running container named cont-a, so you can run commands inside the container
 
+`$ docker container exec -it cont-a /bin/sh`
 
 ## System / status commands
 
