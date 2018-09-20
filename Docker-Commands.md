@@ -23,6 +23,20 @@
 
 `$ docker container ls -l`
 
+- run a container named 'cont1' interactively and open its shell
+
+`$ docker container run --name cont1 -it --rm alpine:latest /bin/sh`
+
+- see an output of all the information about a container named 'cont1'
+
+`docker container inspect cont1'
+
+- see an output of just the IP Address of a container named 'cont1'
+
+`$ docker container inspect --format "{{.NetworkSettings.IPAddress}}" cont1`
+
+
+
 ## System / status commands
 
 - find out all about the underlying OS, available RAM, CPU's, version of Docker, etc.
@@ -49,3 +63,12 @@
 
 `$ docker system events --format 'Type={{.Type}} Image={{.Actor.Attributes.image}} Action={{.Action}}'`
 
+## Network commands
+
+- list docker networks (should return bridge in the list which runs on a single host)
+
+`$ docker network ls`
+
+- get more details about a network (e.g. bridge)
+
+`$ docker inspect bridge`
