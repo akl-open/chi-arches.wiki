@@ -62,6 +62,9 @@
 
 `$ docker container inspect web | grep HostPort`
 
+- pull down and run an nginx web server container built using Alpine Linux and assign the name 'websvr' with a visible port 8888, the flag -p will tell it to map the open port in the container to the specified port. The flag -d says to run the container in the background.
+
+`$ docker container run --name websvr -p 8888:80 -d nginx:alpine`
 
 
 ## Image commands
