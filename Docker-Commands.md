@@ -75,4 +75,8 @@
 
 - to create a custom bridge adapter network named 'sample-net' use this cmd
 
-`$ docker create network --driver bridge sample-net`
+`$ docker network create --driver bridge sample-net`
+
+- find out the subnet for sample-net
+
+`$ docker network inspect sample-net | grep Subnet`
