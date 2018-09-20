@@ -80,3 +80,7 @@
 - find out the subnet for sample-net
 
 `$ docker network inspect sample-net | grep Subnet`
+
+- create a network called 'test-net' using the bridge adapter with a specific subnet
+
+`$ docker network create --driver bridge --subnet "10.1.0.0/16" test-net`
