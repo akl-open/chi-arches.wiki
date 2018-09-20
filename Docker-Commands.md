@@ -53,8 +53,8 @@
 
 - to find out the actual running port for the container named 'web'
 
-`$ docker container port web
-80/tcp -> 0.0.0.0:32768`
+`$ docker container port web`
+`80/tcp -> 0.0.0.0:32768`
 
 
 ## Image commands
