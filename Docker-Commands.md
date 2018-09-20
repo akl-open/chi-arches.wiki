@@ -148,3 +148,7 @@ Note: docker containers can be attached to more than one docker network. This al
 - Apply executable permissions to the binary:
 
 `$ sudo chmod +x /usr/local/bin/docker-compose`
+
+- check the install
+
+`$ docker-compose --version`
