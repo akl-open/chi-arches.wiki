@@ -84,3 +84,13 @@
 - create a network called 'test-net' using the bridge adapter with a specific subnet
 
 `$ docker network create --driver bridge --subnet "10.1.0.0/16" test-net`
+
+- create 2 containers named cont-a and cont-b on the network called test-net 
+
+`$ docker container run --name cont-a -d --network test-net alpine:latest ping 127.0.0.1`
+
+`$ docker container run --name cont-b -d --network test-net alpine:latest ping 127.0.0.1`
+
+- run a network cmd to see which containers are on the network called test-net
+
+`$ docker network inspect test-net`
