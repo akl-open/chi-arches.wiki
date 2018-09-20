@@ -72,3 +72,7 @@
 - get more details about a network (e.g. bridge)
 
 `$ docker inspect bridge`
+
+- to create a custom bridge adapter network named 'sample-net' use this cmd
+
+`$ docker create network --driver bridge sample-net`
