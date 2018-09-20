@@ -170,3 +170,7 @@ Note: docker containers can be attached to more than one docker network. This al
 - tear down the application and clean up
 
 `$ docker-compose down`
+
+- delete any volumes created for the application. Docker compose will prefix the volumes with the parent folder and an underscore. So if the docker-compose.yml file was in a folder named my_project and you created a volume named app-data for the application the following command would work:
+
+`$ docker volume rm my_project_app-data`
