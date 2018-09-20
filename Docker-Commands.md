@@ -47,6 +47,15 @@
 
 `$ docker container rm -f $(docker container ls -aq)`
 
+- pull down and run an nginx web server container built using Alpine Linux. The flag -P will tell it to map the open port in the container to a free port in the 32xxx range. The flag -d says to run the container in the background.
+
+`$ docker container run --name web -P -d nginx:alpine`
+
+- to find out the actual running port for the container named 'web'
+
+`$ docker container port web
+80/tcp -> 0.0.0.0:32768`
+
 
 ## Image commands
 
