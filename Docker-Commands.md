@@ -113,3 +113,7 @@
 `$ docker network inspect test-net`
 
 Note: docker containers can be attached to more than one docker network. This allows for a secure DMZ style docker network config with public facing web / api containers and 'private' or database connecting type containers
+
+- delete a network (note containers must be removed first)
+
+`$ docker network rm test-net`
