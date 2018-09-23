@@ -1,5 +1,16 @@
 # Installing General Dev Software on Ubuntu 16.04
 
+## Remove libreoffice:
+
+- Type the following in terminal:
+
+`$ sudo apt-get remove --purge libreoffice*`
+
+`$ sudo apt-get clean`
+
+`$ sudo apt-get autoremove`
+
+
 ## Update all package repos
 `$ sudo apt update`
 
