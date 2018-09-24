@@ -214,18 +214,23 @@ https://github.com/creationix/nvm#install-script
 
 ### Also Install PowerShell Core on Ubuntu 16.04 to help with docker and azure cmds (optional)
 - Import the public repository GPG keys
+
 `curl https://packages.microsoft.com/keys/microsoft.asc | sudo apt-key add -`
 
 - Register the Microsoft Ubuntu repository
+
 `curl https://packages.microsoft.com/config/ubuntu/16.04/prod.list | sudo tee /etc/apt/sources.list.d/microsoft.list`
 
 - Update apt-get
+
 `sudo apt-get update`
 
 - Install PowerShell
+
 `sudo apt-get install -y powershell`
 
 - Start PowerShell
+
 `powershell`
 
 ## Install Visual Studio Code
