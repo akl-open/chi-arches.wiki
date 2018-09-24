@@ -212,6 +212,22 @@ https://github.com/creationix/nvm#install-script
 
 - Follow the latest Azure CLI [install instructions for Ubuntu Linux from Microsoft](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-apt?view=azure-cli-latest)
 
+### Also Install PowerShell Core on Ubuntu 16.04 to help with docker and azure cmds (optional)
+- Import the public repository GPG keys
+`curl https://packages.microsoft.com/keys/microsoft.asc | sudo apt-key add -`
+
+- Register the Microsoft Ubuntu repository
+`curl https://packages.microsoft.com/config/ubuntu/16.04/prod.list | sudo tee /etc/apt/sources.list.d/microsoft.list`
+
+- Update apt-get
+`sudo apt-get update`
+
+- Install PowerShell
+`sudo apt-get install -y powershell`
+
+- Start PowerShell
+`powershell`
+
 ## Install Visual Studio Code
 
 - The easiest way to install Visual Studio Code for Debian/Ubuntu based distributions is to [download and install the .deb package (64-bit)](https://code.visualstudio.com/Download) through the graphical software center.
