@@ -231,7 +231,7 @@ https://github.com/creationix/nvm#install-script
 
 - Start PowerShell
 
-`powershell`
+`$ pwsh`
 
 ## Install Visual Studio Code
 
