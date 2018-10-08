@@ -28,6 +28,10 @@
 
 `$ sudo apt install git`
 
+- It's useful to have some colour coding for git output in term. This is a git config option.
+
+`$ git config --global --add color.ui true`
+
 `$ sudo apt install git-gui`
 
 - Check by launching git-gui
