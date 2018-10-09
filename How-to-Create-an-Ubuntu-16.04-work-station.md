@@ -226,6 +226,17 @@ https://github.com/creationix/nvm#install-script
 
 `$ docker-compose --version`
 
+<pre><font color="#8AE234"><b>gf@gf-dev</b></font>:<font color="#729FCF"><b>~</b></font>$ sudo curl -L https://github.com/docker/compose/releases/download/1.22.0/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose
+[sudo] password for gf: 
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   617    0   617    0     0    648      0 --:--:-- --:--:-- --:--:--   648
+100 11.2M  100 11.2M    0     0   542k      0  0:00:21  0:00:21 --:--:--  596k
+<font color="#8AE234"><b>gf@gf-dev</b></font>:<font color="#729FCF"><b>~</b></font>$ chmod +x /usr/local/bin/docker-compose
+chmod: changing permissions of &apos;/usr/local/bin/docker-compose&apos;: Operation not permitted
+<font color="#8AE234"><b>gf@gf-dev</b></font>:<font color="#729FCF"><b>~</b></font>$ sudo chmod +x /usr/local/bin/docker-compose
+<font color="#8AE234"><b>gf@gf-dev</b></font>:<font color="#729FCF"><b>~</b></font>$ docker-compose --versio</pre>
+
 ## Install the Azure Command Line Tools
 
 - Follow the latest Azure CLI [install instructions for Ubuntu Linux from Microsoft](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-apt?view=azure-cli-latest)
