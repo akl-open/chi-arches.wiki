@@ -210,7 +210,21 @@ https://github.com/creationix/nvm#install-script
 
 `$ id -nG`
 
+### Install docker compose
 
+- check for the latest release of docker compose [https://github.com/docker/compose/releases](https://github.com/docker/compose/releases)
+
+- run the cmds for downloading the release you want
+
+`$ curl -L https://github.com/docker/compose/releases/download/1.22.0/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose`
+
+- set permission
+
+`$ chmod +x /usr/local/bin/docker-compose`
+
+- check it is ok
+
+`$ docker-compose --version`
 
 ## Install the Azure Command Line Tools
 
