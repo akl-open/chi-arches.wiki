@@ -8,6 +8,7 @@
 8. Select an App Service Plan (create one if none)
 9. Click on "Configure Container"
 10.Click on "Docker Compose"
+
 11.Choose either Azure Container Registry or Docker Hub (Depends on where your image is stored).
 12.If Azure Container Registry, you need to select the Registry.  If Docker Hub, choose the Repository Access.
 13.Choose the docker-compose file from your local. **Take note in Azure the formatting is different**
