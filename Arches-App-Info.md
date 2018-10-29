@@ -11,7 +11,7 @@ This is managed by the requirements.txt file.
 
 ## Setting up Azure BLOB for user upload
 * Add the following and edit if exists.
-`# Azure File Storage
+`# Azure File Storage/n
 DEFAULT_FILE_STORAGE = 'storages.backends.azure_storage.AzureStorage'
 AZURE_ACCOUNT_NAME = '<account_name>'
 AZURE_ACCOUNT_KEY = '<account_key>'
