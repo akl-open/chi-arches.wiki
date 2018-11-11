@@ -20,6 +20,21 @@ This is managed by the requirements.txt file.
 `#Absolute filesystem path to the directory that will hold user-uploaded files.`
 `MEDIA_ROOT = '<blob_url>'`
 
+## Setting up SMTP
+Make sure to fill in the following on settings.py.
+`EMAIL_USE_TLS = True`
+`EMAIL_HOST = ''`
+`EMAIL_HOST_USER = ''`
+`EMAIL_HOST_PASSWORD = ''`
+`EMAIL_PORT = 587`
+
+## Setting up Captcha
+Make sure to fill in the following on settings.py.
+`ENABLE_CAPTCHA = True`
+`RECAPTCHA_PUBLIC_KEY = ''`
+`RECAPTCHA_PRIVATE_KEY = ''`
+`RECAPTCHA_USE_SSL = True`
+
 ## Miscellaneous Notes
 * Changed the original fitted elasticsearch 5.2 to 5.6.
 * Don't commit project folder into image.
