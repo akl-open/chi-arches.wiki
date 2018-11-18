@@ -17,29 +17,29 @@ Ensure you are in the virtual environment before running this commands.
 
 ## Setting up Azure BLOB for user upload
 * Add the following and edit if exists.
-`#Azure File Storage`
-`DEFAULT_FILE_STORAGE = 'storages.backends.azure_storage.AzureStorage'`
-`AZURE_ACCOUNT_NAME = '<account_name>'`
-`AZURE_ACCOUNT_KEY = '<account_key>'`
-`AZURE_CONTAINER = '<blob_container_name>'`
+* `#Azure File Storage`
+* `DEFAULT_FILE_STORAGE = 'storages.backends.azure_storage.AzureStorage'`
+* `AZURE_ACCOUNT_NAME = '<account_name>'`
+* `AZURE_ACCOUNT_KEY = '<account_key>'`
+* `AZURE_CONTAINER = '<blob_container_name>'`
 
 `#Absolute filesystem path to the directory that will hold user-uploaded files.`
 `MEDIA_ROOT = '<blob_url>'`
 
 ## Setting up SMTP
 Make sure to fill in the following on settings.py.
-`EMAIL_USE_TLS = True`
-`EMAIL_HOST = ''`
-`EMAIL_HOST_USER = ''`
-`EMAIL_HOST_PASSWORD = ''`
-`EMAIL_PORT = 587`
+* `EMAIL_USE_TLS = True`
+* `EMAIL_HOST = ''`
+* `EMAIL_HOST_USER = ''`
+* `EMAIL_HOST_PASSWORD = ''`
+* `EMAIL_PORT = 587`
 
 ## Setting up Captcha
 Make sure to fill in the following on settings.py.
-`ENABLE_CAPTCHA = True`
-`RECAPTCHA_PUBLIC_KEY = ''`
-`RECAPTCHA_PRIVATE_KEY = ''`
-`RECAPTCHA_USE_SSL = True`
+* `ENABLE_CAPTCHA = True`
+* `RECAPTCHA_PUBLIC_KEY = ''`
+* `RECAPTCHA_PRIVATE_KEY = ''`
+* `RECAPTCHA_USE_SSL = True`
 
 ## Miscellaneous Notes
 * Changed the original fitted elasticsearch 5.2 to 5.6.
