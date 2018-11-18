@@ -22,8 +22,7 @@ Add the following and edit if exists.
 * `AZURE_ACCOUNT_NAME = '<account_name>'`
 * `AZURE_ACCOUNT_KEY = '<account_key>'`
 * `AZURE_CONTAINER = '<blob_container_name>'`
-
-`#Absolute filesystem path to the directory that will hold user-uploaded files.`
+* `#Absolute filesystem path to the directory that will hold user-uploaded files.`
 `MEDIA_ROOT = '<blob_url>'`
 
 ## Setting up SMTP
