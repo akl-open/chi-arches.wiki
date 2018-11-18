@@ -11,9 +11,9 @@ This is managed by the requirements.txt file.
 
 ## Reindex Elasticsearch
 Ensure you are in the virtual environment before running this commands.
-*`python manage.py es delete_indexes`
-*`python manage.py es setup_indexes`
-*`python manage.py es index_database`
+* `python manage.py es delete_indexes`
+* `python manage.py es setup_indexes`
+* `python manage.py es index_database`
 
 ## Setting up Azure BLOB for user upload
 * Add the following and edit if exists.
