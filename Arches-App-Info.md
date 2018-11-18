@@ -16,7 +16,7 @@ Ensure you are in the virtual environment before running this commands.
 * `python manage.py es index_database`
 
 ## Setting up Azure BLOB for user upload
-* Add the following and edit if exists.
+Add the following and edit if exists.
 * `#Azure File Storage`
 * `DEFAULT_FILE_STORAGE = 'storages.backends.azure_storage.AzureStorage'`
 * `AZURE_ACCOUNT_NAME = '<account_name>'`
