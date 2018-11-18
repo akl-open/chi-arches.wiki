@@ -41,5 +41,4 @@ Make sure to fill in the following on settings.py.
 * `RECAPTCHA_USE_SSL = True`
 
 ## Miscellaneous Notes
-* Changed the original fitted elasticsearch 5.2 to 5.6.
 * Don't commit project folder into image.
