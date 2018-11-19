@@ -9,12 +9,6 @@ This is managed by the requirements.txt file.
 * Add `whitenoise==4.1` in the requirements.txt.
 * STATIC_ROOT in settings.py is not necessary as it is already set up in the docker/settings_local.py file.
 
-## Reindex Elasticsearch
-Ensure you are in the virtual environment before running this commands.
-* `python manage.py es delete_indexes`
-* `python manage.py es setup_indexes`
-* `python manage.py es index_database`
-
 ## Setting up Azure BLOB for user upload
 Add the following and edit if exists.
 * `#Azure File Storage`
