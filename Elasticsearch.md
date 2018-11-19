@@ -1,3 +1,8 @@
+## Elasticsearch Indices
+* strings
+* resource_relations
+* resource
+
 ## Reindex Elasticsearch
 Ensure you are in the virtual environment before running this commands.
 * `python manage.py es delete_indexes`
