@@ -1,7 +1,8 @@
 # Export
 ## Mapping file
+`python manage.py packages -o create_mapping_file -d '<destination>' -g '<resource model uuid>'`  
+
 Alternatively, you may create the mapping file from UI.
-`python manage.py packages -o create_mapping_file -d '<destination>' -g '<resource model uuid>'`
 
 ## Model
 ### Export UUID of specific graph
