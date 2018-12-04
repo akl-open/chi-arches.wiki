@@ -1,3 +1,20 @@
+# Getting into Environment
+1. Have your docker-compose file up and ready with the needed settings for either DEV or TEST.  Enter the folder with docker-compose file.
+2. `docker-compose up`
+3. Run following on a new terminal.
+4. `docker exec -it arches bash`
+5. `source ENV/bin/activate`
+6. Make your designated folders for import/export.
+7. `cd arches`
+8. Run import/export commands.
+
+# Copying from container
+This will copy the file to the current folder
+`docker cp <container_name>:<file path> .`
+
+This will copy all files to current folder
+`docker cp <container_name>:. .`
+
 # Export
 ## Mapping file
 `python manage.py packages -o create_mapping_file -d '<destination>' -g '<resource model uuid>'`  
