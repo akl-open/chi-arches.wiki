@@ -35,6 +35,8 @@ Alternatively, you may create the mapping file from UI.
 `python manage.py packages -o export_graphs -d '<destination>' -g all`
 
 ## Data
+There will be 2 files (a csv/json, and relations).  Remember to change the value of the 'export' node in the mapping file to 'true'.
+
 ### Export business data in CSV
 `python manage.py packages -o export_business_data -d '<destination>' -f 'csv' -c '<mapping file path>' -single_file`
 
