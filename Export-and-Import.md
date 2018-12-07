@@ -43,4 +43,10 @@ There will be 2 files (a csv/json, and relations).  Remember to change the value
 ### Export business data in JSON
 `python manage.py packages -o export_business_data -d '<destination>' -f 'json' -g '<resource model uuid>' -single_file`
 
+# Import
+## Model
+### Import graph
+`python manage.py packages -o import_graphs -s '<model file path>'`
+
+
 
