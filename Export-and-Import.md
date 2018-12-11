@@ -34,6 +34,9 @@ Alternatively, you may create the mapping file from UI.
 ### Export everything
 `python manage.py packages -o export_graphs -d '<destination>' -g all`
 
+## Reference Data
+There's no command line yet.  It has to be exported via UI.  It will time out due to minimum stack.  Run on local and tweak gunicorn.
+
 ## Data
 There will be 2 files (a csv/json, and relations).  Remember to change the value of the 'export' node in the mapping file to 'true'.
 
@@ -47,6 +50,10 @@ There will be 2 files (a csv/json, and relations).  Remember to change the value
 ## Model
 ### Import graph
 `python manage.py packages -o import_graphs -s '<model file path>'`
+
+## Reference Data
+### Import Thesauri/Collections
+`python manage.py packages -o import_reference_data -s '<xml/rdf file path>'`
 
 
 
