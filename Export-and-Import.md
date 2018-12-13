@@ -55,5 +55,11 @@ There will be 2 files (a csv/json, and relations).  Remember to change the value
 ### Import Thesauri/Collections
 `python manage.py packages -o import_reference_data -s '<xml/rdf file path>'`
 
+## Business Data
+### Import Data
+Use UUID for concepts with Macrons i.e. Waitematā
+`python manage.py packages -o import_business_data -s '<source file path> -c '<mapping file path' -ow 'overwrite' --bulk_load`
 
+### Import Relations
+`python manage.py packages -o import_business_data_relations -s '<source file path>`
 
