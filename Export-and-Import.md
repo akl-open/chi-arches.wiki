@@ -60,6 +60,9 @@ There will be 2 files (a csv/json, and relations).  Remember to change the value
 Use UUID for concepts with Macrons i.e. Waitematā
 `python manage.py packages -o import_business_data -s '<source file path> -c '<mapping file path' -ow 'overwrite' --bulk_load`
 
+Known issue where it involves file-list for CSV import.  Workaround JSON.
+`python manage.py packages -o import_business_data -s '<source file_path> -ow 'overwrite' --bulk_load`
+
 ### Import Relations
 `python manage.py packages -o import_business_data_relations -s '<source file path>`
 
