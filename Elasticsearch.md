@@ -6,7 +6,7 @@
 * resource
 
 ## Reindex Elasticsearch
-Connect to the arches container as per [Instructions found here](https://github.com/akl-open/chi-arches/wiki/Running-Arches-Python-Scripts)
+Connect to the arches container as per [Instructions](https://github.com/akl-open/chi-arches/wiki/Running-Arches-Python-Scripts)
 
 Ensure you are in the virtual environment before running this commands.
 * `python manage.py es delete_indexes`
