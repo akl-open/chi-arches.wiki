@@ -1,3 +1,5 @@
+Connect to Azure Container Registry(ACR) as per [Instructions](https://github.com/akl-open/chi-arches/wiki/Connect-to-Azure-Using-the-terminal)
+
 1. Start up the image on your local.  `docker-compose up`
 2. Access the Arches container `docker exec -it arches bash`
 3. Traverse back to \web_root\.  There should be an ENV folder.
