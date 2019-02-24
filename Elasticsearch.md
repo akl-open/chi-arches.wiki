@@ -15,4 +15,5 @@ Ensure you are in the virtual environment before running this commands.
 
 ## List All Indices
 `<elasticsearch url>/_cat/indices?v`
+
 e.g. [https://ak-arches-es-dev.azurewebsites.net/_cat/indices?v(DEV)](https://ak-arches-es-dev.azurewebsites.net/_cat/indices?v)
