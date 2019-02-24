@@ -1,3 +1,5 @@
+Connect to the arches container as per [Instructions found here](https://github.com/akl-open/chi-arches/wiki/Running-Arches-Python-Scripts)
+
 ## Elasticsearch Indices
 * strings
 * resource_relations
