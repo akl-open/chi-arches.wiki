@@ -19,9 +19,13 @@
 
 ## Container Commands
 
-- List containers
+- List last exited containers
 
 `$ docker container ls -l`
+
+- List all containers
+
+`$ docker container ls -a`
 
 - run a container named 'cont1' interactively and open its shell
 
