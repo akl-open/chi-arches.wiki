@@ -15,4 +15,5 @@ The completed file should look like this
 }`
 
 For more detailed information follow the instructions located here: https://development.robinwinslow.uk/2016/06/23/fix-docker-networking-dns/
-or the slack overflow link here: https://stackoverflow.com/questions/24991136/docker-build-could-not-resolve-archive-ubuntu-com-apt-get-fails-to-install-a/40516974#40516974
+
+Or the Stackoverflow link here: https://stackoverflow.com/questions/24991136/docker-build-could-not-resolve-archive-ubuntu-com-apt-get-fails-to-install-a/40516974#40516974
